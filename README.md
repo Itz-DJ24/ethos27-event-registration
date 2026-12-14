@@ -6,6 +6,10 @@ before ignored the limit; this app does not.
 
 Built with Flask and SQLite, no other dependencies.
 
+- **Live app:** https://event-registration-0-1.vercel.app/
+- **Project report:** [`docs/`](docs/2025BSDSAI037_DivjotSingh_Prl_Event_Registration_Project_Report.docx)
+  (Programming Lab I, B.S. Data Science & AI, IIM Sambalpur, Divjot Singh, 2025BSDSAI037)
+
 ## Run it
 
 Windows (Command Prompt or PowerShell):
